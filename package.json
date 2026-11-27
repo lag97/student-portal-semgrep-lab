@@ -1,0 +1,2 @@
+{"name":"northstar-student-portal","version":"1.0.0","private":true,"description":"Secure student portal for Kali Linux VM deployment","engines":{"node":">=22.13.0"},"scripts":{"start":"node server.js","user:add":"node server.js user-add","course:add":"node server.js course-add","enroll":"node server.js enroll","assignment:add":"node server.js assignment-add"}}
+

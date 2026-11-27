@@ -1,0 +1,10 @@
+node_modules/
+data/
+private_uploads/
+.env
+.env.*
+!.env.example
+*.log
+semgrep-results.json
+semgrep-results.txt
+northstar-portal-kali.zip
