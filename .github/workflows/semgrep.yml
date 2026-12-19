@@ -28,7 +28,7 @@ jobs:
           python -m pip install semgrep
 
       - name: Run Semgrep scan
-        run: semgrep scan --config auto --metrics=off --json --output semgrep-results.json .
+        run: semgrep scan --config p/default --metrics=off --json --output semgrep-results.json .
 
       - name: Upload Semgrep report
         if: always()
